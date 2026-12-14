@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Pseudo-Class Practice</title>
+
+    <style>
+     input:hover{
+        background-color: lightblue;
+     }
+     input:focus{
+        background-color: yellow;
+     }
+     button:hover{
+        background-color: orange;
+     }
+     button:active{
+        background-color: blue;
+     }
+     ol li:nth-child(2){
+        background-color: green;
+     }
+    </style>
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <label>Student Name:</label>
+    <input type="text" placeholder="Enter your name">
+
+    <br><br>
+
+    <label>Email:</label>
+    <input type="email" placeholder="Enter your email">
+
+    <br><br>
+
+    <button>Register</button>
+    <button>Cancel</button>
+
+    <h2>Available Courses</h2>
+
+    <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+    </ol>
+
+</body>
+</html>

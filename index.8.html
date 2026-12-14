@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid Layout</title>
+<style>
+    .container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: lightblue;
+    padding: 20px;
+    border: 1px solid black;
+    text-align: center;
+}
+</style>
+</head>
+<body>
+
+    <h1>My Programming Courses</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>HTML</h2>
+            <p>Learn HTML fundamentals.</p>
+        </div>
+
+        <div class="card">
+            <h2>CSS</h2>
+            <p>Learn styling and layouts.</p>
+        </div>
+
+        <div class="card">
+            <h2>JavaScript</h2>
+            <p>Learn programming basics.</p>
+        </div>
+
+        <div class="card">
+            <h2>Python</h2>
+            <p>Learn Python programming.</p>
+        </div>
+
+        <div class="card">
+            <h2>React</h2>
+            <p>Learn frontend development.</p>
+        </div>
+
+        <div class="card">
+            <h2>Node.js</h2>
+            <p>Learn backend development.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
